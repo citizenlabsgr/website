@@ -22,7 +22,7 @@ Sign up on [Meetup](https://www.meetup.com/citizenlabs/) and learn about upcomin
 <br>
 
 {{% subtitle5 "Connect Online" %}}
-Join us on [Slack](https://join.slack.com/t/citizenlabs/shared_invite/enQtNTQ0Mjk1NjQ3NjcxLTI0YTRhOWYzZGY4MTBjMWU0NzU0MGY1OTU3Y2YwYTkxZGI2ZTVhMjQwYWEwMWI4NGUwYjI3OTE3Y2NlNTdhNzU) to chat about ongoing projects. You can also browse our channels to learn more about staying civically engaged!
+Ask a host at Hack Night to invite you to our Slack workspace to chat about ongoing projects. You can also browse our channels to learn more about staying civically engaged!
 
 <!-- TODO: enable when hack nights resume
 
