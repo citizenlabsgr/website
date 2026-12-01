@@ -17,7 +17,7 @@ We gather to share successes, seek support, and work on individual and group pro
 
 {{% title3 "Get Involved" %}}
 {{% subtitle5 "Upcoming Events" %}}
-Sign up on [Meetup](https://www.meetup.com/citizenlabs/) and learn about upcoming Hack Nights. Once you sign up you will get reminders for upcoming meetings.
+Sign up on [Meetup](https://www.meetup.com/citizenlabs/) to explore upcoming Hack Nights. Once you sign up you will get reminders for upcoming meetings.
 
 <br>
 
